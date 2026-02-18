@@ -1,0 +1,1 @@
+Can you describe the most challenging aspect of your project 'RemiAItree'?, You mentioned Python in your resume. How have you applied this in a real-world scenario?, In your 'Crypto Tracker' project, what specific design decisions did you make?, How do you manage branches and pull requests in your workflow?, How do you handle documentation for your open source projects?

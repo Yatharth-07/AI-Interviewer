@@ -1,0 +1,65 @@
+Yatharth  Srivastava  Github:  https://github.com/Yatharth -07 
+Email:  yatharthsrivastava994@gmail.com   
+Portfolio:  https://yatharth -07.github.io/My -Portfolio/  LinkedIn:  https://www.linkedin.com/in/yatharth10/  
+Mobile:  +91-6307241680  
+ 
+ 
+ EDUCATION   
+ Galgotias  University,  Noida  Uttar  Pradesh,  India  
+• B.Tech  - Computer  Science  and Engineering  - CGPA:  7.14/10.0  Oct 2021  - Present 
+Courses:  Operating  Systems,  Data  Structures,  Analysis  Of Algorithms,  Artificial  Intelligence, Machine  Learning,  Networking  
+ 
+•  
+•  
+EXPERIENCE   
+ Architekt  Remote  
+• FullStack AI Engineer  (Intern ) Oct 2025  – Feb 2026  
+◦ Engineered a multi -phase interview system  with dynamic AI persona generation and streaming responses  
+◦ Engineered  intelligent response evaluation framework with real -time scoring (clarity, depth, relevance) and 
+dynamic AI persona generation, increasing candidate engagement by 28% and platform adoption by 35% 
+through co qntextual feedback aligned with interview phases and resume background  
+◦ Built end -to-end interview system  featuring streaming responses, video proctoring with face detection,  AI integration,  
+resulting in 96% question relevance rate and 87% of candidates reporting improved interview performance through  
+structured guidance  
+ 
+PROJECTS   
+ 
+RemiAItree (Machine Learning, Artificial Intelligence, Node.js) (Feb 2023 - Jul 2023):  
+◦ A Code documentation tool, powered by SOTA LLMs like Llama2 and WizardLM -70b which analyzes the code  
+◦ with up to 90% accuracy and easily documents Python code bases inplace with the help of ast module  
+◦ Technologies: Python, React.js,FastAPI, PostgreSQL, Render, Kaggle, Artificial Intelligence  
+Crypto  Tracker  (Node.js,  MongoDB,  REST  APIs)  (Feb  2024  – Mar  2024):  
+◦ Designed  and implemented  a Node.js -based  cryptocurrency  tracker integrating  the CoinGecko  API to fetch  and analyze  
+real-time data  for Bitcoin,  Matic,  and Ethereum,  ensuring  seamless  data  storage  and retrieval  using  MongoDB  
+◦ Developed  RESTful  APIs  to provide  real-time  statistics,  including  price,  market  cap, and 24-hour  changes,  as well as 
+advanced analytics like price standard deviation over the last 100 records  
+◦ Automated  data  updates  and processing  workflows  with  a background  job scheduler  to fetch  and store  cryptocurrency 
+data every 2 hours, improving system accuracy and efficiency  
+ 
+SKILLS   
+◦ Languages  Python,  Java,  SQL,  Bash  
+◦ Frameworks  TensorFlow,  Keras,  PyTorch,  FastAPI,  Streamlit  
+◦ Tools/Platform   GIT, MySQL,  Excel,  Azure,  AWS,  HuggingFace,  OpenAI,  Azure  AI 
+◦ Soft-Skills  Leadership,  Formulated,  Adaptive,  Conceptualized  
+CERTIFICATIONS   
+◦ Data Analytics  & Visualization,  Nov 22 
+ 
+HONORS AND  AWARDS   
+◦ Secured  Top 10 in the Coders'  Carnival  Hackathon,  demonstrating  innovative  problem -solving  and teamwork 
+skills  
+◦ Recognized  as top 50 finalist  in the TechGig  Code  Gladiators  2023 , competing  among  50,000+ 
+developers worldwide (Oct 2021)  
+EXTRA -CURRICULAR , VOLUNTEER  EXPERIENCE  AND  LANGUAGE   
+ Technical  Coordinator  at E-Cell  Club,  Galgotias  University  Noida,  India  
+• Organized  events,  conducted  workshops  and delivered  workshops  reaching  over  750+  student.  Apr 2023  – Apr 2024  
+Technical  Team  Member  in TechnoJam  Club  Noida,  India  
+• Lead  a team  with  50+ individuals  and established  proper  set of policies.  Nov 2021  – Nov 2022  
+Languages  
+• English,  Hindi  • Little  Scholar  Academy,  Gorakhpur  
+Class  XII - CGPA:  7.5/10.0   Uttar Pradesh,  India  
+Mar  2020  – Jul2021  
+Saraswati  Sishu  Mandir  Sr. Sec.  School,  
+Class  X - CGPA:  7.8/10.0  Gorakhpur  Uttar Pradesh,  India  
+Mar  2018  – Jul 2019  
+ 
+• 

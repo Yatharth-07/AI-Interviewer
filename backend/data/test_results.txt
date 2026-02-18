@@ -1,0 +1,64 @@
+﻿============================= test session starts =============================
+platform win32 -- Python 3.9.7, pytest-8.4.2, pluggy-1.6.0 -- C:\Users\hp\AppData\Local\Programs\Python\Python39\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\hp\Desktop\AI_Interviewer
+plugins: anyio-4.12.1, langsmith-0.4.37
+collecting ... collected 5 items
+
+tests/test_api.py::test_health PASSED                                    [ 20%]
+tests/test_api.py::test_upload_resume_no_file PASSED                     [ 40%]
+tests/test_api.py::test_upload_resume_txt FAILED                         [ 60%]
+tests/test_api.py::test_generate_questions PASSED                        [ 80%]
+tests/test_api.py::test_evaluate_answers_validation PASSED               [100%]
+
+================================== FAILURES ===================================
+___________________________ test_upload_resume_txt ____________________________
+
+client = <FlaskClient <Flask 'app'>>
+
+    def test_upload_resume_txt(client):
+        data = {'file': (open('tests/sample_resume.txt', 'rb'), 'sample_resume.txt')}
+        rv = client.post('/api/upload_resume', data=data, content_type='multipart/form-data')
+        assert rv.status_code == 200
+        assert 'resume_text' in rv.json
+        assert 'interview_id' in rv.json
+>       assert rv.json['resume_text'] == 'This is a sample resume text.'
+E       AssertionError: assert 'This is a sa...esume text.\n' == 'This is a sa... resume text.'
+E         
+E         - This is a sample resume text.
+E         + This is a sample resume text.
+E         ?                              +
+
+tests\test_api.py:39: AssertionError
+============================== warnings summary ===============================
+..\..\AppData\Local\Programs\Python\Python39\lib\site-packages\google\api_core\_python_version_support.py:246
+  C:\Users\hp\AppData\Local\Programs\Python\Python39\lib\site-packages\google\api_core\_python_version_support.py:246: FutureWarning: You are using a non-supported Python version (3.9.7). Google will not post any further updates to google.api_core supporting this Python version. Please upgrade to the latest Python version, or at least Python 3.10, and then update google.api_core.
+    warnings.warn(message, FutureWarning)
+
+..\..\AppData\Local\Programs\Python\Python39\lib\site-packages\google\auth\__init__.py:54
+  C:\Users\hp\AppData\Local\Programs\Python\Python39\lib\site-packages\google\auth\__init__.py:54: FutureWarning: You are using a Python version 3.9 past its end of life. Google will update google-auth with critical bug fixes on a best-effort basis, but not with any other fixes or features. Please upgrade your Python version, and then update google-auth.
+    warnings.warn(eol_message.format("3.9"), FutureWarning)
+
+..\..\AppData\Local\Programs\Python\Python39\lib\site-packages\google\oauth2\__init__.py:40
+  C:\Users\hp\AppData\Local\Programs\Python\Python39\lib\site-packages\google\oauth2\__init__.py:40: FutureWarning: You are using a Python version 3.9 past its end of life. Google will update google-auth with critical bug fixes on a best-effort basis, but not with any other fixes or features. Please upgrade your Python version, and then update google-auth.
+    warnings.warn(eol_message.format("3.9"), FutureWarning)
+
+generate_interview_questions.py:4
+  C:\Users\hp\Desktop\AI_Interviewer\generate_interview_questions.py:4: FutureWarning: 
+  
+  All support for the `google.generativeai` package has ended. It will no longer be receiving 
+  updates or bug fixes. Please switch to the `google.genai` package as soon as possible.
+  See README for more details:
+  
+  https://github.com/google-gemini/deprecated-generative-ai-python/blob/main/README.md
+  
+    import google.generativeai as genai
+
+..\..\AppData\Local\Programs\Python\Python39\lib\site-packages\PyPDF2\__init__.py:21
+  C:\Users\hp\AppData\Local\Programs\Python\Python39\lib\site-packages\PyPDF2\__init__.py:21: DeprecationWarning: PyPDF2 is deprecated. Please move to the pypdf library instead.
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ===========================
+FAILED tests/test_api.py::test_upload_resume_txt - AssertionError: assert 'Th...
+=================== 1 failed, 4 passed, 5 warnings in 2.70s ===================

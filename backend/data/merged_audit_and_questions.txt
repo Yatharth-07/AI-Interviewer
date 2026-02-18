@@ -1,0 +1,297 @@
+================================================================================
+CRITICAL RESUME AUDIT + INTERVIEW QUESTIONS
+Yatharth Srivastava - AI/Full-Stack Engineer
+================================================================================
+
+================================================================================
+RED FLAG #1: "28% engagement increase & 35% adoption increase" (Architekt)
+================================================================================
+
+CLAIM:
+"Engineered intelligent response evaluation framework... increasing candidate 
+engagement by 28% and platform adoption by 35% through contextual feedback"
+
+RED FLAGS IDENTIFIED:
+───────────────────
+
+1. NO BASELINE METRICS
+   • What was the engagement/adoption rate BEFORE? 
+   • Without a baseline, these percentages are meaningless noise.
+   • Common manipulation: if baseline was 1%, then 35% looks like +0.35 pts.
+
+2. UNDEFINED MEASUREMENT
+   • HOW was engagement measured? (clicks? time spent? completion rate?)
+   • HOW was adoption measured? (new signups? returning users? feature usage?)
+   • Which metrics did YOU directly influence vs. other team members?
+
+3. TEAM-BASED LANGUAGE + NO PERSONAL ATTRIBUTION
+   • "Engineered" is singular but outcome involves product adoption.
+   • Likely team effort masked by single-author language.
+   • You built a COMPONENT, but adoption is driven by marketing, UX, sales, etc.
+
+4. INTERN-LEVEL INFLATED IMPACT
+   • You were an intern (Oct 2025 - Feb 2026 = 5 months max).
+   • Platform-wide adoption metrics are business KPIs, rarely moved by one intern.
+   • Suspicious claim for someone new to the company.
+
+5. MISSING CONTROL GROUP
+   • Were these increases causally linked to YOUR work?
+   • Or did adoption increase because of other releases, marketing, pricing changes?
+
+───────────────────────────────────────────────────────────────────────────────
+
+HIGH-PRESSURE INTERVIEW QUESTION:
+
+"You claim your evaluation framework increased platform adoption by 35%. 
+Walk me through this step-by-step:
+
+1. What was the adoption rate (exact number, not %) on day 1 of your internship?
+2. What is it today? (exact number)
+3. Pull up the analytics dashboard RIGHT NOW—show me the delta and the date 
+   your code shipped vs. when the adoption curve changed.
+4. What other product releases, marketing campaigns, or changes shipped in 
+   the same 5-month window?
+5. Show me the A/B test results or control group data proving your feature 
+   caused the 35% lift.
+6. If you can't access that data, who on the team should I ask to verify 
+   this claim, and what would they say was YOUR specific contribution?"
+
+EXPECTED OUTCOME:
+If the candidate cannot produce:
+  ✗ Exact before/after metrics with dates
+  ✗ Isolation of their contribution from other variables
+  ✗ A/B test or control group data
+→ Claim is FABRICATED or heavily overstated.
+
+The fact that they claim ownership of a platform KPI as an intern is a major 
+red flag for credibility.
+
+================================================================================
+RED FLAG #2: "90% accuracy" in code documentation (RemiAItree)
+================================================================================
+
+CLAIM:
+"A code documentation tool, powered by SOTA LLMs like Llama2 and WizardLM-70b 
+which analyzes the code with up to 90% accuracy and easily documents Python 
+code bases in place with the help of ast module"
+
+RED FLAGS IDENTIFIED:
+───────────────────
+
+1. "UP TO 90%" IS MEANINGLESS
+   • "Up to" = maximum observed, cherry-picked result.
+   • What is AVERAGE accuracy? Median? P50? P95?
+   • Typical: test on 5 repos, 1 gets 90%, average is 64%. Report the 90%.
+
+2. NO ACCURACY DEFINITION
+   • Accuracy measured HOW? (string matching? semantic similarity? human eval?)
+   • Against WHAT ground truth? (hand-written docs? unit tests? both?)
+   • On WHAT test set size? (3 files? 300? 3,000?)
+
+3. "SOTA LLMs" = NO PERSONAL CONTRIBUTION CLAIMED
+   • You used existing models (Llama2, WizardLM-70b).
+   • YOU did NOT train or fine-tune them (no evidence provided).
+   • So where is YOUR technical innovation?
+   • "AST module" = Python standard library (since 2006).
+   • You assembled existing tools—what was the novel engineering?
+
+4. UNVERIFIABLE CLAIM
+   • Project dates: Feb 2023 - Jul 2023.
+   • That's a 5-month hobbyist project.
+   • GitHub link exists but claiming 90% accuracy on what basis?
+   • Did you hand-verify 100 samples? 10? Did you use BLEU/ROUGE scores?
+
+5. VAGUE ABOUT FAILURE MODES
+   • When does it fail? (complex functions? OOP? async code?)
+   • What types of code have 50%+ error rates?
+   • Did you stress-test edge cases or just run happy-path examples?
+
+────────────────────────────────────────────────────────────────────────────
+
+HIGH-PRESSURE INTERVIEW QUESTION:
+
+"You claim 90% accuracy for RemiAItree. Let's lock this down:
+
+1. Show me your test dataset. How many Python files? Lines of code?
+2. Define 'accuracy' PRECISELY. (String matching? AST-diff? Semantic eval?)
+3. Who verified the ground truth? (You manually? Peer review? Automated?)
+4. What is the accuracy distribution across difficulty levels?
+   - Simple getters/setters: ___% 
+   - Complex business logic: ___%
+   - Nested OOP patterns: ___%
+5. Show me 5 examples of code that your system FAILED on.
+6. Did Llama2 or WizardLM ever hallucinate broken documentation? 
+   Show me one case.
+7. This was a Feb-Jul 2023 project. Have you since replicated this with 
+   newer LLMs (Llama3, GPT-4)? Why not? If they get 85% but you got 90%, 
+   what changed?
+8. If I run this tool on my proprietary codebase, what accuracy should 
+   I expect, and what's your liability if it's wrong?"
+
+EXPECTED OUTCOME:
+If the candidate cannot produce:
+  ✗ Reproducible test data and methodology
+  ✗ Clear definition of "accuracy" and verification process
+  ✗ Honest discussion of failure modes
+  ✗ Evidence of rigorous validation (not just a few demo runs)
+→ The 90% claim is UNVALIDATED and likely inflated.
+
+This is a hobbyist project inflated with SOTA language to sound impressive.
+
+================================================================================
+RED FLAG #3: "96% question relevance rate" & "87% improved performance" 
+(Architekt Interview System)
+================================================================================
+
+CLAIM:
+"Built end-to-end interview system featuring streaming responses, video 
+proctoring with face detection, AI integration, resulting in 96% question 
+relevance rate and 87% of candidates reporting improved interview performance"
+
+RED FLAGS IDENTIFIED:
+───────────────────
+
+1. "QUESTION RELEVANCE RATE" IS VAGUE
+   • Relevant to WHAT? (resume? job description? interview stage?)
+   • Measured HOW? (candidate feedback? manual review? ML classifier?)
+   • By WHOM? (you? hiring managers? candidates? automated?)
+   • Sample size? (tested on 10 candidates? 1,000?)
+
+2. "87% REPORTED IMPROVED PERFORMANCE" = SELECTION BIAS
+   • This is CANDIDATE SELF-ASSESSMENT, not objective measure.
+   • Candidates want to be hired—of course they'll report "improvement"!
+   • No control group (candidates using old system vs. new system).
+   • No objective measure (actual hire-to-performance correlation).
+   • This is a NET PROMOTER SCORE masquerading as a technical claim.
+
+3. YOU BUILT A COMPONENT, NOT THE OUTCOME
+   • You built "streaming responses, video proctoring, AI integration."
+   • But question relevance depends on:
+     ✗ Interview prompt engineering (who wrote the questions?)
+     ✗ AI model selection & training (who tuned the model?)
+     ✗ Resume parsing (who built that?)
+     ✗ Hiring rubric (who defined "good" answers?)
+   • If 3/4 of these were done by others, your 96% claim is FALSE.
+
+4. INTERN CANNOT MOVE THESE METRICS
+   • Candidate reporting is a PRODUCT metric.
+   • As an intern, you have NO business decision-making power.
+   • Did you push the candidate survey? Analyze results? Design the survey?
+   • Or did you build a feature and PM/data team measured it, then you claimed it?
+
+5. IMPOSSIBLE METRICS FOR 5-MONTH INTERNSHIP
+   • You started Oct 2025, ended Feb 2026 (5 months).
+   • Building a video proctoring + AI system alone = 2-3 months (if solo).
+   • Testing at scale with 1,000+ candidate feedback = time you didn't have.
+   • Where did these metrics come from?
+
+────────────────────────────────────────────────────────────────────────────
+
+HIGH-PRESSURE INTERVIEW QUESTION:
+
+"You claim 96% question relevance and 87% of candidates reported improved 
+performance. These are massive claims. Walk me through this:
+
+1. Show me the exact survey or feedback mechanism. 
+   - Who wrote the survey questions?
+   - How many candidates answered? (Need N ≥ 100 for statistical validity)
+   - What was the exact wording of the 'improvement' question?
+
+2. What is the confidence interval on 87%? (±3%? ±15%?)
+   - If you surveyed 20 candidates, that's 87% = 17/20. That's not 
+     statistically significant.
+
+3. Define 'question relevance' precisely.
+   - Who judged relevance? You? Hiring managers? An ML classifier?
+   - Show me the rubric. Give me an example of a 'relevant' Q and 
+     'irrelevant' Q.
+   - How did you validate that your judgment matches hiring outcomes?
+
+4. Show me the A/B test.
+   - Did you run the old system vs. new system on the same candidates?
+   - Or did you just measure the new system alone? (That's not an experiment.)
+   - What's the P-value? (p < 0.05 or you have no proof.)
+
+5. You built 'streaming, video proctoring, AI integration.'
+   - Which of these drove the 96% relevance? (Be specific—one thing only.)
+   - If it was AI integration, what AI model? Who trained it? On what data?
+   - Did you train the model, or did you call an API (OpenAI, Gemini)?
+
+6. Show me the code diff. 
+   - Before vs. after your changes.
+   - How much of the codebase is YOUR work vs. inherited from teammates?
+   - (This exposes if you're claiming credit for others' work.)
+
+7. Why were these metrics not formalized in your job title?
+   - If you moved 35% adoption, 96% relevance, 87% satisfaction in 5 months, 
+   - shouldn't your job title be 'Senior Fullstack Engineer' not 'Intern'?
+   - The gap between impact (huge) and title (entry-level) is suspicious."
+
+EXPECTED OUTCOME:
+If the candidate cannot produce:
+  ✗ A reproducible survey with sample size ≥ 100
+  ✗ Statistical confidence intervals or A/B test results
+  ✗ Clear definition of "relevance" with validation against hiring outcomes
+  ✗ Code diffs proving their direct contribution
+  ✗ Explanation of why such massive impact didn't earn a promotion
+→ These claims are FABRICATED or heavily misattributed.
+
+================================================================================
+ADDITIONAL INTERVIEW QUESTIONS
+================================================================================
+
+QUESTION 1/5 - ARCHITEKT PROJECT:
+For your FullStack AI Engineer internship at Architekt, you engineered a multi-phase interview system with dynamic AI persona generation and streaming responses, along with video proctoring and face detection. Can you elaborate on the technical architecture you designed for this system, specifically addressing how you integrated the AI components for persona generation and real-time response evaluation, and what specific challenges you encountered while implementing the streaming and video proctoring features?
+
+QUESTION 2/5 - REMIAITREE PROJECT:
+In your RemiAItree project, you utilized SOTA LLMs like Llama2 and WizardLM-70b to achieve up to 90% accuracy in documenting Python codebases, leveraging the `ast` module. Walk me through your process for selecting, integrating, and fine-tuning these LLMs for the specific task of code documentation. What were the most significant technical hurdles you faced in parsing Python code with `ast` and ensuring the generated documentation was both accurate and contextually relevant?
+
+QUESTION 3/5 - CRYPTO TRACKER PROJECT:
+Your Crypto Tracker project involved designing and implementing RESTful APIs for real-time data and advanced analytics, including price standard deviation over 100 records, alongside automated data updates with a background job scheduler. Could you discuss the data modeling decisions you made in MongoDB to efficiently store and retrieve historical cryptocurrency data, and how you ensured data consistency and accuracy given the real-time API integrations and periodic background updates?
+
+QUESTION 4/5 - LEADERSHIP & TEAMWORK:
+You've demonstrated strong leadership through your roles in the E-Cell and TechnoJam Clubs, as well as securing Top 10 in the Coders' Carnival Hackathon. Can you share a specific experience where you had to lead a technical team or initiative, either in a club or during a hackathon, to overcome a significant technical challenge or unexpected roadblock? Describe your leadership approach, how you motivated your team, and the ultimate outcome?
+
+QUESTION 5/5 - AI/ML CONTINUOUS LEARNING:
+Given your extensive experience with AI and Machine Learning technologies, including TensorFlow, Keras, PyTorch, and integrating with OpenAI and HuggingFace, how do you stay current with the rapidly evolving AI/ML landscape? Can you provide an example of a time you had to quickly learn and apply a new AI model, framework, or technique to solve a problem, and what was your learning process?
+
+================================================================================
+SUMMARY OF AUDIT FINDINGS
+================================================================================
+
+CANDIDATE PATTERN:
+──────────────────
+1. Uses VAGUE METRICS ("up to 90%", "28%", "87%") without baselines, definitions, 
+   or control groups.
+
+2. Makes TEAM CONTRIBUTIONS sound PERSONAL through clever language:
+   - "Engineered" (implies solo technical work)
+   - But outcomes (adoption, relevance) require product, marketing, data teams.
+
+3. Claims INFLATED IMPACT for INTERN-LEVEL work:
+   - Platform adoption = business KPI (unlikely for 1 intern to move)
+   - Survey satisfaction = product metric (not technical achievement)
+   - Code accuracy = unvalidated academic claim
+
+4. HIDES LACK OF OWNERSHIP by attributing work to tools, not actions:
+   - "powered by SOTA LLMs" (didn't train them)
+   - "with the help of ast module" (standard library, trivial)
+   - "resulting in 96% relevance" (didn't define or measure it)
+
+5. CONVENIENTLY MISSING DATA:
+   - No GitHub repos with actual results
+   - No metrics dashboard screenshots
+   - No A/B tests or ground truth validation
+   - No peer reviews or external verification
+
+OVERALL CREDIBILITY ASSESSMENT:
+───────────────────────────────
+🚩 HIGH RISK: Candidate is either:
+   A) Conflating team wins with personal contributions
+   B) Misrepresenting unvalidated claims as facts
+   C) Exaggerating scope of entry-level work
+
+Recommend: Ask these interview questions. If candidate 
+cannot provide evidence, do not advance past phone screen.
+
+================================================================================
